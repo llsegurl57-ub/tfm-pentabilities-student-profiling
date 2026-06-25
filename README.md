@@ -10,7 +10,7 @@ This repository contains the code developed for the Master's thesis:
 - **Degree:** MSc in Fundamental Principles of Data Science
 - **Institution:** Universitat de Barcelona, Facultat de Matemàtiques i Informàtica
 - **Supervisors:** Caterina Calsamiglia (Pentabilities) and Eloi Puertas (Universitat de Barcelona)
-- **Submission date:** June 25, 2026
+- **Submission date:** June 2026
 
 ## Project overview
 
