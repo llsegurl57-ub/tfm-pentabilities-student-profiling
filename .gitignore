@@ -1,0 +1,30 @@
+# Confidential data must never be committed.
+/data/
+
+# Generated analysis outputs.
+/outputs/*
+!/outputs/.gitkeep
+!/outputs/figures/
+/outputs/figures/*
+!/outputs/figures/clustering/
+!/outputs/figures/overall_treatment_effects/
+!/outputs/figures/predictions/
+/outputs/figures/clustering/*
+!/outputs/figures/clustering/.gitkeep
+/outputs/figures/overall_treatment_effects/*
+!/outputs/figures/overall_treatment_effects/.gitkeep
+/outputs/figures/predictions/*
+!/outputs/figures/predictions/.gitkeep
+
+# Notebook and Python caches.
+**/.ipynb_checkpoints/
+**/__pycache__/
+*.py[cod]
+
+# Local environments and editor files.
+.venv/
+.conda/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
